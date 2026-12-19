@@ -6,6 +6,8 @@
 
 ![terminal](./terminal.svg)
 
-![Visits](https://komarev.com/ghpvc/?username=xevansz&label=Visits&color=58a6ff&style=flat&base=265)
+<div align="center">
+![Visits](https://komarev.com/ghpvc/?username=xevansz&label=Visits&color=58a6ff&style=flat)
+</div>
 
 <!-- more here later -->
