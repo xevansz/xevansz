@@ -1,17 +1,9 @@
 <!-- —————— **Crymson Void** —————— -->
 
-### 【 愛 · Evans 】
+### 【 愛 · Hey, I'm Evans 👋】
 
-```bash
-$ whoami
-data scientist — I train models and occasionally they train me back
+![terminal](./terminal.svg)
 
-$ ls ~/projects
-kinderjoy/      telugu-bible-app/      something-always-broken/      NewRoop/
+![Visits](https://komarev.com/ghpvc/?username=xevansz&label=Visits&color=58a6ff&style=flat&base=265)
 
-$ ./touch_grass.sh
-bash: command not found
-
-$ echo $STATUS
-open to interesting problems. bring data, bring bugs, bring both.
-```
+<!-- more here later -->
