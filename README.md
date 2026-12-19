@@ -7,7 +7,7 @@
 ![terminal](./terminal.svg)
 
 <div align="center">
-![Visits](https://komarev.com/ghpvc/?username=xevansz&label=Visits&color=58a6ff&style=flat)
+![Visits](https://komarev.com/ghpvc/?username=xevansz&label=Visits&color=58a6ff&style=flat&base=265)
 </div>
 
 <!-- more here later -->
